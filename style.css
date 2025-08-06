@@ -1,0 +1,308 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+
+.container_menu{
+    width: 1250px;
+    display: flex;
+    justify-content: space-between;
+    margin: auto;
+
+}
+
+.menu_doacoes {
+    z-index: 1;
+    background-color: rgb(21, 46, 31);
+    padding: 15px;
+    position: fixed;
+    top: -70px;
+    /* Inicialmente fora da tela (acima) */
+    left: 0;
+    width: 100%;
+    top: 0;
+    /* Move a barra para a posição visível */
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    h1{
+        color:white;
+       padding-top: 15px;
+    }
+}
+
+.margin_top_colapse{
+    padding-top: 110px;
+}
+
+.menu_interno_doacoes {
+    
+    height: 80px;  
+    display: flex;
+    justify-content: end;
+    align-items: flex-end;
+}
+
+.navegadores_doacoes {
+    height: 100px;
+    display: flex;
+    align-items: center;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+a {
+    padding-left: 35px;
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    border: none;
+
+}
+
+/*-------------------------------------------------- Registro dos Cadastros- Somente ADM pode acessar --------------------------------------------------------*/
+body {
+    font-family: Arial, sans-serif;
+    background-color: rgb(236, 231, 231);
+    margin: 0;
+    padding: 20px;
+}
+
+h3 {
+    color: rgb(0, 0, 0);
+    text-align: center;
+    margin-bottom: 30px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+th,
+td {
+    padding: 20px 30px;
+    text-align: left;
+}
+
+thead {
+    background-color: rgb(21, 46, 31);
+    color: white;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+tbody tr:hover {
+    background-color: #e9f5ff;
+}
+
+tfoot {
+    background-color: rgb(21, 46, 31);
+    font-weight: bold;
+    text-align: left;
+}
+
+a.editar,
+a.deletar {
+    text-decoration: none;
+    padding: 6px 12px;
+    border-radius: 4px;
+    font-size: 14px;
+    margin-right: 5px;
+}
+
+a.editar {
+    background-color: rgb(4, 124, 4);
+    color: white;
+}
+
+a.editar:hover {
+    background-color: rgb(4, 124, 4);
+}
+
+a.deletar {
+    background-color: rgb(172, 4, 4);
+    color: white;
+}
+
+a.deletar:hover {
+    background-color: rgb(172, 4, 4);
+}
+
+td[colspan="6"] {
+    text-align: center;
+    padding: 20px;
+    color: white;
+}
+
+/*------------------------------------------------------------ Postagens das Doações -------------------------------------------------------------------------*/
+
+/* Container principal */
+.container_doacoes {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 30px 20px;
+}
+
+.titulo_pagina {
+    margin-bottom: 40px;
+}
+
+/* Grid de postagens */
+.grid_postagens {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    gap: 25px;
+    margin-bottom: 30px;
+}
+
+/* Card de postagem */
+.card_postagem {
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+}
+
+.card_postagem:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(46, 125, 46, 0.2);
+    border-color: #4a9d4a;
+}
+
+/* Imagem da postagem */
+.imagem_postagem {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-bottom: 3px solid #e8f5e8;
+}
+
+/* Conteúdo do card */
+.conteudo_postagem {
+    padding: 20px;
+}
+
+.titulo_postagem {
+    font-size: 20px;
+    font-weight: bold;
+    color: #2e7d2e;
+    margin-bottom: 10px;
+    line-height: 1.3;
+}
+
+.descricao_postagem {
+    color: #5a6b5a;
+    font-size: 14px;
+    margin-bottom: 15px;
+    line-height: 1.5;
+    overflow: hidden;
+}
+
+/* Informações da postagem */
+.info_postagem {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+    padding-top: 10px;
+    border-top: 1px solid #e8f5e8;
+}
+
+.categoria_postagem {
+    background: linear-gradient(135deg, #4a9d4a, #5cb85c);
+    color: white;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.data_postagem {
+    color: #7a8a7a;
+    font-size: 12px;
+}
+
+/* Perfil do doador */
+.perfil_doador {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.avatar_doador {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #4a9d4a, #5cb85c);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: bold;
+    margin-right: 10px;
+    font-size: 16px;
+}
+
+.nome_doador {
+    font-weight: 600;
+    color: #2e7d2e;
+    font-size: 14px;
+}
+
+/* Botões de ação */
+.acoes_postagem {
+    display: flex;
+    gap: 10px;
+}
+
+.btn_acao {
+    flex: 1;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+}
+
+.btn_primario {
+    background: linear-gradient(135deg, #4a9d4a, #5cb85c);
+    color: white;
+}
+
+.btn_primario:hover {
+    background: linear-gradient(135deg, #3d8b3d, #4a9d4a);
+    transform: translateY(-2px);
+}
+
+.btn_secundario {
+    background: #f0f8f0;
+    color: #2e7d2e;
+    border: 2px solid #e8f5e8;
+}
+
+.btn_secundario:hover {
+    background: #e8f5e8;
+    border-color: #4a9d4a;
+}
+/*---------------------------------------------------------- Página do Administrador -------------------------------------------------------------------------*/
+
+/*---------------------------------------------------------- Perfil do Usuario -------------------------------------------------------------------------------*/
+perfil_container{
+    
+}
